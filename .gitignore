@@ -1,4 +1,5 @@
 .venv/
+venv/
 __pycache__/
 *.pyc
 .pytest_cache/
@@ -7,6 +8,10 @@ nltk_data/
 *.env
 .env.*
 secrets.*
+*.pem
+*.key
+*.log
+.DS_Store
 node_modules/
 dist/
 build/
