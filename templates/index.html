@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PayPilot FAQ Ledger</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <a class="skip-link" href="#query-input">Skip to inquiry bar</a>
+
+  <header class="topbar" role="banner">
+    <div class="topbar-inner">
+      <div class="brand">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="4" stroke="currentColor" stroke-width="1.75" />
+          <path d="M8 9.5H20M8 14H15.5M8 18.5H13" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" />
+          <circle cx="19.5" cy="18.5" r="2.25" fill="var(--accent)" />
+        </svg>
+        <div>
+          <h1 class="brand-title">PayPilot FAQ Ledger</h1>
+          <p class="brand-subtitle">Offline NLP Desk &middot; {{ faq_count }} Verified Entries</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span class="status-pill" aria-label="Offline TF-IDF engine active">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Offline TF-IDF</span>
+        </span>
+        <button
+          type="button"
+          id="clear-ledger-btn"
+          class="icon-btn"
+          aria-label="Clear conversation ledger"
+          title="Clear ledger"
+        >
+          <span>Clear</span>
+        </button>
+        <button
+          type="button"
+          id="theme-toggle"
+          class="icon-btn"
+          aria-label="Toggle light and dark theme"
+          aria-pressed="false"
+          title="Toggle theme (Alt+T)"
+        >
+          <svg class="theme-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="4.5" stroke="currentColor" stroke-width="1.75" />
+            <path d="M12 2.5V5M12 19V21.5M2.5 12H5M19 12H21.5M5.3 5.3L7.1 7.1M16.9 16.9L18.7 18.7M18.7 5.3L16.9 7.1M7.1 16.9L5.3 18.7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+          </svg>
+          <span id="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="desk-shell" id="main-content">
+    <section class="command-panel" aria-label="Ask PayPilot">
+      <form id="faq-form" class="inquiry-form" novalidate>
+        <label for="query-input" class="visually-hidden">Ask a question about PayPilot</label>
+        <div class="input-wrap">
+          <span class="input-prefix" aria-hidden="true">INQ</span>
+          <input
+            id="query-input"
+            name="message"
+            type="text"
+            autocomplete="off"
+            placeholder="Ask about PayPilot stack, voice/text commands, cashback, Supabase RPC, or Insights..."
+            aria-describedby="input-hint"
+          />
+          <kbd class="kbd-hint" id="input-hint" aria-hidden="true">/</kbd>
+        </div>
+        <button type="submit" id="submit-btn" class="submit-btn">
+          <span>Ask</span>
+        </button>
+      </form>
+
+      <div class="starter-section">
+        <span class="section-label">Quick Inquiries</span>
+        <div class="starter-chips" role="list" aria-label="Suggested starter questions">
+          {% for q in starter_questions %}
+          <button type="button" class="chip-btn" role="listitem" data-question="{{ q }}">
+            {{ q }}
+          </button>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section class="ledger-section" aria-label="Conversation ledger">
+      <div class="ledger-header">
+        <h2 class="ledger-heading">Inquiry Ledger</h2>
+        <span class="ledger-meta" id="entry-counter">0 entries</span>
+      </div>
+
+      <div id="empty-state" class="empty-ledger">
+        <p class="empty-title">No inquiries stamped yet.</p>
+        <p class="empty-copy">
+          Select a Quick Inquiry above or type any question about PayPilot's Azerbaijani-market AI finance features.
+        </p>
+      </div>
+
+      <ol id="ledger-stream" class="ledger-stream" aria-live="polite" aria-relevant="additions"></ol>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
