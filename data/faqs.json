@@ -1,0 +1,268 @@
+[
+  {
+    "id": "faq-01",
+    "category": "Overview",
+    "question": "What is PayPilot?",
+    "answer": "PayPilot is an AI finance assistant app built for the Azerbaijani market. It supports voice and text commands, card and cashback recommendations, atomic transaction logs via Supabase RPC, and an Insights dashboard.",
+    "keywords": ["paypilot", "overview", "about", "app", "assistant", "finance", "what is"]
+  },
+  {
+    "id": "faq-02",
+    "category": "Overview",
+    "question": "Which market is PayPilot built for?",
+    "answer": "PayPilot is specifically designed as an AI finance assistant app for the Azerbaijani market.",
+    "keywords": ["market", "azerbaijan", "azerbaijani", "region", "country", "target audience"]
+  },
+  {
+    "id": "faq-03",
+    "category": "Tech Stack",
+    "question": "What mobile framework does PayPilot use?",
+    "answer": "PayPilot is built using React Native with Expo, allowing cross-platform mobile development.",
+    "keywords": ["framework", "react native", "expo", "mobile", "frontend", "ui framework"]
+  },
+  {
+    "id": "faq-04",
+    "category": "Tech Stack",
+    "question": "What programming language is PayPilot written in?",
+    "answer": "PayPilot is written in TypeScript on top of React Native Expo.",
+    "keywords": ["language", "typescript", "ts", "code", "programming", "written in"]
+  },
+  {
+    "id": "faq-05",
+    "category": "Tech Stack",
+    "question": "What backend and database platform powers PayPilot?",
+    "answer": "PayPilot uses Supabase as its backend and database platform, including Supabase RPC for atomic transaction logs.",
+    "keywords": ["backend", "database", "supabase", "storage", "server", "db"]
+  },
+  {
+    "id": "faq-06",
+    "category": "Tech Stack",
+    "question": "Which AI model powers PayPilot?",
+    "answer": "PayPilot uses Gemini to power its AI finance assistant capabilities.",
+    "keywords": ["ai", "gemini", "model", "llm", "intelligence", "google gemini"]
+  },
+  {
+    "id": "faq-07",
+    "category": "Commands",
+    "question": "How can users interact with PayPilot?",
+    "answer": "Users can interact with PayPilot using either voice commands or text commands, as well as by viewing the Insights dashboard.",
+    "keywords": ["interact", "use", "input", "voice", "text", "commands", "how to use"]
+  },
+  {
+    "id": "faq-08",
+    "category": "Commands",
+    "question": "Does PayPilot support voice commands?",
+    "answer": "Yes, PayPilot supports voice commands so you can speak naturally to the AI finance assistant.",
+    "keywords": ["voice", "speech", "speak", "audio", "microphone", "voice command"]
+  },
+  {
+    "id": "faq-09",
+    "category": "Commands",
+    "question": "Can I type text commands instead of using voice?",
+    "answer": "Yes, PayPilot supports text commands alongside voice commands, so you can type whenever you prefer.",
+    "keywords": ["text", "type", "typing", "written", "chat", "text command", "keyboard"]
+  },
+  {
+    "id": "faq-10",
+    "category": "Cards & Cashback",
+    "question": "What card-related help does PayPilot provide?",
+    "answer": "PayPilot provides card recommendations to help you choose the right card for your spending.",
+    "keywords": ["card", "cards", "recommendation", "suggest", "payment card", "choose card"]
+  },
+  {
+    "id": "faq-11",
+    "category": "Cards & Cashback",
+    "question": "How does PayPilot help with cashback?",
+    "answer": "PayPilot offers cashback recommendations so you can pick the card that gives you better cashback on a purchase.",
+    "keywords": ["cashback", "cash back", "rewards", "bonus", "percent", "discount"]
+  },
+  {
+    "id": "faq-12",
+    "category": "Cards & Cashback",
+    "question": "Can PayPilot recommend both cards and cashback together?",
+    "answer": "Yes, card and cashback recommendation is a core feature of PayPilot, helping you select the best option.",
+    "keywords": ["card and cashback", "best card", "optimize", "compare cards", "recommend"]
+  },
+  {
+    "id": "faq-13",
+    "category": "Transactions",
+    "question": "How are transactions recorded in PayPilot?",
+    "answer": "PayPilot records atomic transaction logs via Supabase RPC.",
+    "keywords": ["transaction", "record", "log", "logging", "save", "rpc", "entry"]
+  },
+  {
+    "id": "faq-14",
+    "category": "Transactions",
+    "question": "Why does PayPilot use Supabase RPC for transactions?",
+    "answer": "PayPilot uses Supabase RPC so that transaction logs are executed atomically, keeping financial records consistent.",
+    "keywords": ["why rpc", "supabase rpc", "atomic", "consistency", "database function"]
+  },
+  {
+    "id": "faq-15",
+    "category": "Transactions",
+    "question": "What does atomic transaction logging mean in PayPilot?",
+    "answer": "Atomic transaction logging via Supabase RPC means each transaction log operation completes as a single indivisible unit without partial writes.",
+    "keywords": ["atomic", "atomicity", "partial write", "all or nothing", "transaction integrity"]
+  },
+  {
+    "id": "faq-16",
+    "category": "Insights",
+    "question": "What analytics view does PayPilot offer?",
+    "answer": "PayPilot includes an Insights dashboard where users can review their financial activity.",
+    "keywords": ["analytics", "insights", "dashboard", "view", "reports", "overview"]
+  },
+  {
+    "id": "faq-17",
+    "category": "Insights",
+    "question": "What is the Insights dashboard used for?",
+    "answer": "The Insights dashboard presents your financial insights and transaction summaries in one place inside PayPilot.",
+    "keywords": ["insights dashboard", "purpose", "track", "spending", "summary", "metrics"]
+  },
+  {
+    "id": "faq-18",
+    "category": "Tech Stack",
+    "question": "Is PayPilot a mobile app or a desktop website?",
+    "answer": "PayPilot is a mobile app built with React Native Expo.",
+    "keywords": ["mobile app", "desktop", "website", "platform", "phone", "app type"]
+  },
+  {
+    "id": "faq-19",
+    "category": "Tech Stack",
+    "question": "Can PayPilot run on iOS and Android?",
+    "answer": "Because PayPilot is built with React Native Expo, it targets both iOS and Android mobile platforms.",
+    "keywords": ["ios", "android", "cross platform", "iphone", "smartphone", "platforms"]
+  },
+  {
+    "id": "faq-20",
+    "category": "Tech Stack",
+    "question": "Why is TypeScript used in PayPilot?",
+    "answer": "PayPilot uses TypeScript to provide static type checking and safer code across its React Native Expo application.",
+    "keywords": ["why typescript", "type safety", "static types", "ts benefits", "code quality"]
+  },
+  {
+    "id": "faq-21",
+    "category": "Tech Stack",
+    "question": "What role does Gemini play in PayPilot?",
+    "answer": "Gemini powers PayPilot's AI assistant features, helping process voice and text commands and support smart recommendations.",
+    "keywords": ["gemini role", "ai role", "how gemini works", "assistant engine", "nlp"]
+  },
+  {
+    "id": "faq-22",
+    "category": "Tech Stack",
+    "question": "What role does Supabase play in PayPilot?",
+    "answer": "Supabase serves as PayPilot's backend platform and executes atomic transaction logs through Supabase RPC.",
+    "keywords": ["supabase role", "backend role", "rpc", "postgres", "data layer"]
+  },
+  {
+    "id": "faq-23",
+    "category": "Overview",
+    "question": "Who is PayPilot designed for?",
+    "answer": "PayPilot is designed for users in the Azerbaijani market who want an AI-powered finance assistant.",
+    "keywords": ["who", "users", "audience", "target", "azerbaijan", "customers"]
+  },
+  {
+    "id": "faq-24",
+    "category": "Commands",
+    "question": "Can I use PayPilot quietly without speaking?",
+    "answer": "Yes, PayPilot supports text commands so you can type your requests without using voice.",
+    "keywords": ["quiet", "silent", "no voice", "without speaking", "text only", "type"]
+  },
+  {
+    "id": "faq-25",
+    "category": "Transactions",
+    "question": "How does PayPilot keep transaction logs reliable?",
+    "answer": "PayPilot keeps transaction logs reliable by executing them atomically through Supabase RPC.",
+    "keywords": ["reliable", "reliability", "safe", "consistent", "transaction log", "integrity"]
+  },
+  {
+    "id": "faq-26",
+    "category": "Cards & Cashback",
+    "question": "Can PayPilot help me choose a card before paying?",
+    "answer": "Yes, PayPilot offers card and cashback recommendations to help you select the best card before making a payment.",
+    "keywords": ["before paying", "checkout", "select card", "which card", "payment"]
+  },
+  {
+    "id": "faq-27",
+    "category": "Tech Stack",
+    "question": "What is the full technology stack of PayPilot?",
+    "answer": "PayPilot's tech stack consists of React Native Expo, TypeScript, Supabase (with RPC for atomic transaction logs), and Gemini.",
+    "keywords": ["tech stack", "stack", "technologies", "architecture", "tools", "components"]
+  },
+  {
+    "id": "faq-28",
+    "category": "Tech Stack",
+    "question": "Is Expo used in PayPilot?",
+    "answer": "Yes, PayPilot is built on React Native Expo.",
+    "keywords": ["expo", "react native expo", "expo framework", "sdk"]
+  },
+  {
+    "id": "faq-29",
+    "category": "Insights",
+    "question": "Does PayPilot have a dashboard?",
+    "answer": "Yes, PayPilot features an Insights dashboard for viewing your financial insights.",
+    "keywords": ["dashboard", "screen", "insights", "panel", "charts"]
+  },
+  {
+    "id": "faq-30",
+    "category": "Overview",
+    "question": "What are the main features of PayPilot?",
+    "answer": "PayPilot's core features are voice and text commands, card and cashback recommendations, atomic transaction logs via Supabase RPC, and the Insights dashboard.",
+    "keywords": ["features", "capabilities", "functions", "what can it do", "highlights"]
+  },
+  {
+    "id": "faq-31",
+    "category": "Transactions",
+    "question": "Does PayPilot support atomic database transactions?",
+    "answer": "Yes, PayPilot implements atomic transaction logs using Supabase RPC.",
+    "keywords": ["atomic database", "rpc call", "database transaction", "acid", "supabase"]
+  },
+  {
+    "id": "faq-32",
+    "category": "Commands",
+    "question": "Are both voice and text inputs available in PayPilot?",
+    "answer": "Yes, PayPilot supports both voice commands and text commands for interacting with the assistant.",
+    "keywords": ["both", "voice and text", "dual input", "modalities", "commands"]
+  },
+  {
+    "id": "faq-33",
+    "category": "Overview",
+    "question": "How does PayPilot combine AI and personal finance?",
+    "answer": "PayPilot pairs Gemini-powered voice and text commands with card and cashback recommendations, atomic transaction logs via Supabase RPC, and an Insights dashboard.",
+    "keywords": ["combine ai", "ai finance", "how it works", "personal finance", "smart assistant"]
+  },
+  {
+    "id": "faq-34",
+    "category": "Cards & Cashback",
+    "question": "Does PayPilot provide cashback optimization?",
+    "answer": "Yes, PayPilot includes a card and cashback recommendation feature to help maximize cashback.",
+    "keywords": ["cashback optimization", "maximize cashback", "earn cashback", "best cashback"]
+  },
+  {
+    "id": "faq-35",
+    "category": "Transactions",
+    "question": "Where are PayPilot transaction logs stored?",
+    "answer": "Transaction logs are stored in Supabase and written atomically via Supabase RPC.",
+    "keywords": ["stored", "where", "save transactions", "supabase", "history", "logs"]
+  },
+  {
+    "id": "faq-36",
+    "category": "Insights",
+    "question": "Can I review my financial activity in PayPilot?",
+    "answer": "Yes, you can review your financial insights and activity on PayPilot's Insights dashboard.",
+    "keywords": ["review", "activity", "check spending", "financial overview", "insights"]
+  },
+  {
+    "id": "faq-37",
+    "category": "Overview",
+    "question": "Is PayPilot tailored to local Azerbaijani users?",
+    "answer": "Yes, PayPilot is built specifically as an AI finance assistant for the Azerbaijani market.",
+    "keywords": ["local", "tailored", "azerbaijani users", "baku", "azn", "market"]
+  },
+  {
+    "id": "faq-38",
+    "category": "Chatbot",
+    "question": "How does this FAQ chatbot answer questions about PayPilot?",
+    "answer": "This FAQ chatbot runs completely offline using NLTK text preprocessing and TF-IDF cosine similarity with keyword boosting to match your question to PayPilot's knowledge base.",
+    "keywords": ["chatbot", "offline", "nltk", "tfidf", "cosine similarity", "how does this work"]
+  }
+]
