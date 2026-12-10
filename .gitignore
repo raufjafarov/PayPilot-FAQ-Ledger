@@ -3,3 +3,10 @@ __pycache__/
 *.pyc
 .pytest_cache/
 nltk_data/
+.env
+*.env
+.env.*
+secrets.*
+node_modules/
+dist/
+build/
